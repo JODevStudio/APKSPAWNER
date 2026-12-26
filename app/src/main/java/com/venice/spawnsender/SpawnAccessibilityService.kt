@@ -200,7 +200,7 @@ class SpawnAccessibilityService : AccessibilityService() {
 
     private fun tryImeSend(node: AccessibilityNodeInfo): Boolean {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) return false
-        return node.performAction(AccessibilityNodeInfo.ACTION_IME_ENTER)
+        return node.performAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_IME_ENTER.id)
     }
 
     private fun showOverlay(cfg: SpawnConfig) {
